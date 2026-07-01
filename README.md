@@ -1,2 +1,3 @@
 # tesseract-node
-A minimalist version of tesseract for javascript
+
+A minimalist usage of asm tesseract in node
